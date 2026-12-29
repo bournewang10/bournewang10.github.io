@@ -4,378 +4,491 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Bourne Wang, Independent Researcher. Human consciousness, prehistoric art and artificial intelligence.">
+<meta name="description" content="Bourne Wang — Independent Researcher. Research on human consciousness, prehistoric art and AI expression mechanisms.">
 <title>Bourne Wang | Independent Researcher</title>
+
 <style>
 :root {
-  --bg:#101010;
-  --panel:#171715;
-  --text:#e9e6df;
-  --muted:#aaa69e;
-  --gold:#bca477;
-  --line:#30302d;
+  --bg: #101010;
+  --panel: #171717;
+  --text: #e8e5df;
+  --muted: #99958d;
+  --gold: #b69a66;
+  --line: #303030;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:35px}
-body{
- margin:0;background:var(--bg);color:var(--text);
- font-family:Georgia,"Times New Roman",serif;
- line-height:1.85;
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.8;
 }
-a{color:inherit;text-decoration:none}
-button{font:inherit}
-.sidebar{
- position:fixed;left:0;top:0;width:265px;height:100vh;
- padding:62px 36px;border-right:1px solid var(--line);
- background:#111;display:flex;flex-direction:column;z-index:10;
+
+.sidebar {
+  position: fixed;
+  width: 245px;
+  height: 100vh;
+  padding: 48px 30px;
+  border-right: 1px solid var(--line);
+  background: #121212;
 }
-.logo{font-size:27px;letter-spacing:.5px}
-.role{
- color:var(--gold);font:11px Arial,sans-serif;
- letter-spacing:2px;margin-top:9px;line-height:2;
+
+.name {
+  font-size: 25px;
+  color: #f2eee6;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
 }
-nav{margin-top:67px}
-nav a{
- display:block;padding:10px 0;color:#96938c;
- font:11px Arial,sans-serif;letter-spacing:1.8px;
- transition:.2s;
+
+.role {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 55px;
 }
-nav a:hover{color:var(--gold)}
-.sidebar-bottom{
- margin-top:auto;color:#777;
- font:11px/2 Arial,sans-serif;
+
+nav a {
+  display: block;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 10px 0;
+  font-size: 14px;
+  transition: .2s;
 }
-.lang{
- margin-top:30px;background:none;border:1px solid var(--line);
- color:var(--gold);padding:8px 12px;cursor:pointer;
- font:11px Arial,sans-serif;letter-spacing:1px;
+
+nav a:hover { color: var(--gold); }
+
+.language {
+  margin-top: 35px;
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 7px 15px;
+  cursor: pointer;
 }
-main{margin-left:265px;padding:0 9%;max-width:1500px}
-.hero{
- min-height:750px;display:flex;flex-direction:column;
- justify-content:center;border-bottom:1px solid var(--line);
+
+main {
+  margin-left: 245px;
+  max-width: 1200px;
+  padding: 65px 9%;
 }
-.eyebrow,.section-label{
- color:var(--gold);font:11px Arial,sans-serif;
- letter-spacing:3px;text-transform:uppercase;
+
+section {
+  padding: 65px 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 30px;
 }
-h1{
- font-size:clamp(65px,8vw,105px);font-weight:normal;
- line-height:1.04;letter-spacing:-3px;margin:35px 0 20px;
+
+.hero {
+  min-height: 550px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
-.hero-sub{
- font-size:21px;font-style:italic;color:#aaa69e;
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
 }
-.hero-text{max-width:760px;margin-top:42px;color:#b9b5ad;font-size:16px}
-.hero-links{margin-top:38px;display:flex;gap:28px;flex-wrap:wrap}
-.gold-link{
- color:var(--gold);font:11px Arial,sans-serif;
- letter-spacing:1.5px;border-bottom:1px solid var(--gold);
- padding-bottom:5px;
+
+h1 {
+  font-size: clamp(42px, 6vw, 70px);
+  font-weight: normal;
+  line-height: 1.15;
+  margin: 25px 0;
 }
-.section{padding:105px 0;border-bottom:1px solid var(--line)}
-h2{font-size:38px;font-weight:normal;margin:15px 0 30px}
-h3{font-weight:normal}
-.section-intro{max-width:800px;color:#b5b0a8}
-.grid{
- display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
- gap:17px;margin-top:38px;
+
+h2 {
+  font-size: 28px;
+  font-weight: normal;
+  margin-bottom: 30px;
 }
-.item{
- padding:27px;background:var(--panel);
- border:1px solid var(--line);
+
+h3 {
+  font-size: 18px;
+  font-weight: normal;
+  color: var(--gold);
 }
-.item small{
- color:var(--gold);font:10px Arial,sans-serif;letter-spacing:2px;
+
+p {
+  color: #bcb8b0;
+  font-size: 15px;
 }
-.item h3{font-size:21px;margin:14px 0 9px}
-.item p{font-size:14px;color:var(--muted)}
-.theory{
- padding:30px 0;border-bottom:1px solid var(--line);
+
+.lead {
+  font-size: 19px;
+  max-width: 720px;
 }
-.theory h3{font-size:23px;margin:0 0 10px}
-.theory p{color:var(--muted);max-width:780px}
-.pub{
- padding:24px 0;border-bottom:1px solid var(--line);
+
+.gold { color: var(--gold); }
+
+.paper {
+  padding: 23px 0;
+  border-bottom: 1px solid var(--line);
 }
-.pub small{color:var(--gold);font:10px Arial,sans-serif;letter-spacing:2px}
-.pub h3{font-size:20px;margin:10px 0}
-.pub p{font-size:13px;color:var(--muted)}
-.pub a{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:1px}
-.project{
- padding:25px 0;border-bottom:1px solid var(--line);
+
+.paper h3 {
+  color: var(--text);
+  line-height: 1.5;
 }
-.project h3{font-size:21px}
-.project p{color:var(--muted);font-size:14px}
-.contact-list{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px}
-footer{padding:35px 0;color:#777;font:10px Arial,sans-serif;letter-spacing:1px}
-@media(max-width:760px){
- .sidebar{
-  position:relative;width:100%;height:auto;padding:24px;
-  border-right:none;border-bottom:1px solid var(--line);
- }
- nav{margin-top:20px;display:flex;flex-wrap:wrap;gap:0 18px}
- nav a{padding:7px 0}
- .sidebar-bottom{display:none}
- .lang{margin-top:15px}
- main{margin:0;padding:0 25px}
- .hero{min-height:600px}
- .section{padding:70px 0}
- .grid{grid-template-columns:1fr}
- h2{font-size:31px}
+
+.paper p { font-size: 13px; }
+
+.doi {
+  color: var(--gold);
+  font-size: 13px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.doi:hover { text-decoration: underline; }
+
+.tag {
+  display: inline-block;
+  border: 1px solid #51452f;
+  color: var(--gold);
+  padding: 4px 12px;
+  font-size: 12px;
+  margin: 5px 5px 5px 0;
+}
+
+footer {
+  padding: 45px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.zh { display: none; }
+
+body.chinese .en { display: none; }
+body.chinese .zh { display: block; }
+
+@media(max-width: 760px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 22px;
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .role { margin-bottom: 15px; }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 16px;
+  }
+
+  nav a { padding: 4px 0; }
+
+  .language { margin-top: 12px; }
+
+  main {
+    margin-left: 0;
+    padding: 25px;
+  }
+
+  .hero { min-height: 420px; }
 }
 </style>
 </head>
+
 <body>
 
 <aside class="sidebar">
- <div class="logo">Bourne Wang</div>
- <div class="role">INDEPENDENT<br>RESEARCHER</div>
+  <div class="name">Bourne Wang</div>
+  <div class="role">INDEPENDENT RESEARCHER</div>
 
- <nav>
-  <a href="#home" data-en="HOME" data-zh="首页">HOME</a>
-  <a href="#about" data-en="ABOUT" data-zh="关于研究者">ABOUT</a>
-  <a href="#theory" data-en="THEORETICAL FRAMEWORK" data-zh="理论框架">THEORETICAL FRAMEWORK</a>
-  <a href="#research" data-en="RESEARCH" data-zh="研究领域">RESEARCH</a>
-  <a href="#publications" data-en="PUBLICATIONS" data-zh="学术论文">PUBLICATIONS</a>
-  <a href="#projects" data-en="PROJECTS" data-zh="研究项目">PROJECTS</a>
-  <a href="#contact" data-en="CONTACT" data-zh="学术联系">CONTACT</a>
- </nav>
+  <nav>
+    <a href="#home">Home / 首页</a>
+    <a href="#about">About / 关于</a>
+    <a href="#theory">Theory / 理论</a>
+    <a href="#research">Research / 研究</a>
+    <a href="#publications">Publications / 论文</a>
+    <a href="#projects">Projects / 课题</a>
+    <a href="#contact">Contact / 联系</a>
+  </nav>
 
- <button class="lang" onclick="toggleLanguage()" id="langButton">中文 / EN</button>
-
- <div class="sidebar-bottom">
-  Independent Research<br>
-  © 2026 Bourne Wang
- </div>
+  <button class="language" onclick="toggleLanguage()">
+    中文 / EN
+  </button>
 </aside>
 
 <main>
 
-<section class="hero" id="home">
- <div class="eyebrow" data-en="INDEPENDENT RESEARCHER · ACADEMIC RESEARCH"
- data-zh="独立研究者 · 学术研究">INDEPENDENT RESEARCHER · ACADEMIC RESEARCH</div>
+<section id="home" class="hero">
+  <div class="eyebrow">ART · CONSCIOUSNESS · ARTIFICIAL INTELLIGENCE</div>
 
- <h1>Bourne<br>Wang.</h1>
-
- <div class="hero-sub"
- data-en="Researching the Nature of Consciousness and the Mechanisms of Expression."
- data-zh="探索意识的本质与表达机制。">
- Researching the Nature of Consciousness and the Mechanisms of Expression.
- </div>
-
- <p class="hero-text"
- data-en="My research focuses on the nature of human consciousness, prehistoric artistic expression and the development of artificial intelligence. Through an interdisciplinary perspective, I explore the relationship between innate life-based consciousness, acquired consciousness and the mechanisms through which expression develops."
- data-zh="我的研究主要围绕人类意识的本质、史前艺术表达与人工智能的发展机制展开。通过跨学科研究，探讨生命固有的本真意识、后天培养意识，以及不同意识层次参与表达和创造的方式。">
- My research focuses on the nature of human consciousness, prehistoric artistic expression and the development of artificial intelligence. Through an interdisciplinary perspective, I explore the relationship between innate life-based consciousness, acquired consciousness and the mechanisms through which expression develops.
- </p>
-
- <div class="hero-links">
-  <a class="gold-link" href="#research" data-en="EXPLORE RESEARCH →" data-zh="探索研究方向 →">EXPLORE RESEARCH →</a>
-  <a class="gold-link" href="#publications" data-en="VIEW PUBLICATIONS →" data-zh="查看学术论文 →">VIEW PUBLICATIONS →</a>
- </div>
-</section>
-
-<section class="section" id="about">
- <div class="section-label" data-en="01 / ABOUT" data-zh="01 / 关于研究者">01 / ABOUT</div>
- <h2 data-en="About the Researcher" data-zh="关于研究者">About the Researcher</h2>
-
- <p class="section-intro"
- data-en="Bourne Wang is an independent researcher working across the fields of human consciousness, prehistoric art and artificial intelligence. His research examines how consciousness is expressed through artistic creation, cultural development and emerging forms of artificial intelligence."
- data-zh="Bourne Wang 是一名独立研究者，研究涉及人类意识、史前艺术与人工智能等领域。研究重点在于考察意识如何通过艺术创造、文化发展以及新兴人工智能表达机制呈现出来。">
- Bourne Wang is an independent researcher working across the fields of human consciousness, prehistoric art and artificial intelligence. His research examines how consciousness is expressed through artistic creation, cultural development and emerging forms of artificial intelligence.
- </p>
-
- <p class="section-intro"
- data-en="A central concern of this work is the distinction and relationship between innate consciousness as a basic attribute of life and acquired consciousness shaped through experience, environment and culture."
- data-zh="研究的重要出发点，是区分并探讨本真意识与后天培养意识之间的关系：前者是生命固有的基本属性，后者则是在经验、环境与文化参与下形成和发展的意识层次。">
- A central concern of this work is the distinction and relationship between innate consciousness as a basic attribute of life and acquired consciousness shaped through experience, environment and culture.
- </p>
-</section>
-
-<section class="section" id="theory">
- <div class="section-label" data-en="02 / THEORETICAL FRAMEWORK" data-zh="02 / 理论框架">02 / THEORETICAL FRAMEWORK</div>
- <h2 data-en="A Framework for Understanding Consciousness" data-zh="关于意识结构的理论框架">A Framework for Understanding Consciousness</h2>
-
- <div class="theory">
-  <h3 data-en="Innate Consciousness" data-zh="本真意识">Innate Consciousness</h3>
-  <p data-en="Innate consciousness is proposed as a basic attribute inherent in living beings. It provides the life-based foundation for initial perception, instinctive responses and forms of expression."
-  data-zh="本真意识是生命固有的基本属性，是生命感知倾向、本能表现及相关表达活动的基础。它并非一种具体的存在方式，而是生命意识的基本属性。">
-  Innate consciousness is proposed as a basic attribute inherent in living beings. It provides the life-based foundation for initial perception, instinctive responses and forms of expression.
-  </p>
- </div>
-
- <div class="theory">
-  <h3 data-en="Acquired Consciousness" data-zh="后天培养意识">Acquired Consciousness</h3>
-  <p data-en="Acquired consciousness develops through environmental experience, learning, cultural participation and accumulated knowledge. It contributes to the expansion and organization of expression."
-  data-zh="后天培养意识是在环境经验、学习、文化参与和知识积累过程中形成与发展的意识层次，参与表达方式的扩展、组织和创造。">
-  Acquired consciousness develops through environmental experience, learning, cultural participation and accumulated knowledge. It contributes to the expansion and organization of expression.
-  </p>
- </div>
-
- <div class="theory">
-  <h3 data-en="The Relationship Between Consciousness and Expression" data-zh="意识与表达的关系">The Relationship Between Consciousness and Expression</h3>
-  <p data-en="The research examines how different layers of consciousness interact in artistic creation, cultural expression and the development of artificial intelligence."
-  data-zh="研究进一步考察不同意识层次如何在艺术创造、文化表达及人工智能表达机制的发展过程中发生作用与协同。">
-  The research examines how different layers of consciousness interact in artistic creation, cultural expression and the development of artificial intelligence.
-  </p>
- </div>
-</section>
-
-<section class="section" id="research">
- <div class="section-label" data-en="03 / RESEARCH AREAS" data-zh="03 / 研究领域">03 / RESEARCH AREAS</div>
- <h2 data-en="Research Areas" data-zh="研究领域">Research Areas</h2>
-
- <div class="grid">
-  <div class="item">
-   <small>01 · CONSCIOUSNESS</small>
-   <h3 data-en="Human Consciousness" data-zh="人类意识研究">Human Consciousness</h3>
-   <p data-en="The nature of innate consciousness, acquired consciousness and their developmental relationship."
-   data-zh="研究本真意识、后天培养意识及其发展关系，探索人类意识结构与表达基础。">
-   The nature of innate consciousness, acquired consciousness and their developmental relationship.
-   </p>
+  <div class="en">
+    <h1>Exploring the<br>Nature of Consciousness</h1>
+    <p class="lead">
+      Research on human consciousness, prehistoric artistic
+      expression, and the mechanisms of artificial intelligence.
+    </p>
+    <p class="gold">Bourne Wang · Independent Researcher</p>
   </div>
-  <div class="item">
-   <small>02 · PREHISTORIC ART</small>
-   <h3 data-en="Prehistoric Art" data-zh="史前艺术研究">Prehistoric Art</h3>
-   <p data-en="Artistic expression, sculptural form and the relationship between early human creativity and consciousness."
-   data-zh="研究史前雕刻艺术、造型机制，以及早期人类艺术创造与意识表达之间的关系。">
-   Artistic expression, sculptural form and the relationship between early human creativity and consciousness.
-   </p>
+
+  <div class="zh">
+    <h1>探索意识的<br>本质与表达</h1>
+    <p class="lead">
+      以人类意识、史前艺术表达及人工智能表达机制为核心，
+      探索生命意识与创造性表达之间的内在关系。
+    </p>
+    <p class="gold">Bourne Wang · 独立研究者</p>
   </div>
-  <div class="item">
-   <small>03 · ANCIENT CULTURE</small>
-   <h3 data-en="Ancient Art and Culture" data-zh="古代艺术与文化">Ancient Art and Culture</h3>
-   <p data-en="The relationship between visual symbols, cultural experience, artistic creation and spiritual expression."
-   data-zh="研究视觉符号、文化经验、艺术创造与精神表达之间的联系。">
-   The relationship between visual symbols, cultural experience, artistic creation and spiritual expression.
-   </p>
-  </div>
-  <div class="item">
-   <small>04 · ARTIFICIAL INTELLIGENCE</small>
-   <h3 data-en="AI Expression Mechanisms" data-zh="人工智能表达机制">AI Expression Mechanisms</h3>
-   <p data-en="The development of acquired functions, dynamic relational memory and continuous expression in artificial intelligence."
-   data-zh="研究人工智能的后天培养型功能、动态关系记忆机制及持续表达发展机制。">
-   The development of acquired functions, dynamic relational memory and continuous expression in artificial intelligence.
-   </p>
-  </div>
- </div>
 </section>
 
-<section class="section" id="publications">
- <div class="section-label" data-en="04 / PUBLICATIONS" data-zh="04 / 学术论文">04 / PUBLICATIONS</div>
- <h2 data-en="Selected Publications" data-zh="已发表研究成果">Selected Publications</h2>
- <p class="section-intro"
- data-en="Research papers published through Zenodo. Select a DOI to access the corresponding record."
- data-zh="以下为通过 Zenodo 发布的研究成果。点击 DOI 可以进入对应的正式记录。">
- Research papers published through Zenodo. Select a DOI to access the corresponding record.
- </p>
+<section id="about">
+  <div class="eyebrow">01 / ABOUT</div>
+  <h2>About the Researcher</h2>
 
- <div class="pub">
-  <small>RESEARCH PAPER · 01</small>
-  <h3 data-en="Life, Consciousness and Prehistoric Artistic Expression — A Preliminary Proposal of the Theory of Innate Human Consciousness"
-  data-zh="《生命的存在、意识属性与史前艺术表达——人类本真意识理论的初步提出》">
-  Life, Consciousness and Prehistoric Artistic Expression
-  </h3>
-  <a href="https://doi.org/10.5281/zenodo.23852690" target="_blank">DOI: 10.5281/zenodo.23852690 ↗</a>
- </div>
+  <div class="en">
+    <p class="lead">Bourne Wang</p>
+    <p>
+      Independent Researcher focusing on the relationships
+      between life, consciousness, artistic expression,
+      cultural development and artificial intelligence.
+    </p>
+    <p>
+      His research explores the intrinsic foundations of
+      consciousness and the ways in which experience,
+      culture and acquired cognition shape human expression.
+    </p>
+  </div>
 
- <div class="pub">
-  <small>RESEARCH PAPER · 02</small>
-  <h3 data-en="Innate Consciousness and Acquired Consciousness: A Theoretical Exploration of the Structure and Development of Human Consciousness"
-  data-zh="《本真意识与后天培养意识：人类意识结构及其发展关系的理论探索》">
-  Innate Consciousness and Acquired Consciousness
-  </h3>
-  <a href="https://doi.org/10.5281/zenodo.23997702" target="_blank">DOI: 10.5281/zenodo.23997702 ↗</a>
- </div>
+  <div class="zh">
+    <p class="lead">Bourne Wang</p>
+    <p>
+      独立研究者，主要研究人类意识、史前艺术、
+      文化表达与人工智能表达机制之间的关系。
+    </p>
+    <p>
+      研究重点在于探索生命意识的内在基础，
+      以及后天经验、文化发展与认知活动
+      如何参与并影响人类的表达与创造。
+    </p>
+  </div>
 
- <div class="pub">
-  <small>RESEARCH PAPER · 03</small>
-  <h3 data-en="Research Paper 03 · Zenodo Record" data-zh="第三篇研究论文 · Zenodo 正式记录">Research Paper 03</h3>
-  <a href="https://doi.org/10.5281/zenodo.24242969" target="_blank">DOI: 10.5281/zenodo.24242969 ↗</a>
- </div>
-
- <div class="pub">
-  <small>RESEARCH PAPER · 04</small>
-  <h3 data-en="Consciousness Expression and Relational Organization in Paleolithic Sculpture"
-  data-zh="《旧石器时代雕刻艺术中的意识表达与关系组织》">
-  Consciousness Expression and Relational Organization in Paleolithic Sculpture
-  </h3>
-  <a href="https://doi.org/10.5281/zenodo.24341570" target="_blank">DOI: 10.5281/zenodo.24341570 ↗</a>
- </div>
-
- <div class="pub">
-  <small>RESEARCH PAPER · 05</small>
-  <h3 data-en="Research Paper 05 · Zenodo Record" data-zh="第五篇研究论文 · Zenodo 正式记录">Research Paper 05</h3>
-  <a href="https://doi.org/10.5281/zenodo.24520480" target="_blank">DOI: 10.5281/zenodo.24520480 ↗</a>
- </div>
+  <p>
+    ORCID:
+    <a class="doi" href="https://orcid.org/0009-0004-4690-6163"
+       target="_blank">0009-0004-4690-6163</a>
+  </p>
 </section>
 
-<section class="section" id="projects">
- <div class="section-label" data-en="05 / CURRENT PROJECTS" data-zh="05 / 当前研究项目">05 / CURRENT PROJECTS</div>
- <h2 data-en="Ongoing Research" data-zh="持续研究项目">Ongoing Research</h2>
+<section id="theory">
+  <div class="eyebrow">02 / THEORETICAL FRAMEWORK</div>
+  <h2>Core Theoretical Framework</h2>
 
- <div class="project">
-  <h3 data-en="Hongshan Culture: Bird-Shaped Jade Objects"
-  data-zh="红山文化鸟型玉器研究">Hongshan Culture: Bird-Shaped Jade Objects</h3>
-  <p data-en="Research on artistic form, spiritual symbolism and consciousness-related creative mechanisms in Hongshan culture."
-  data-zh="围绕红山文化鸟型玉器的造型艺术、精神象征与意识创造机制展开研究。">
-  Research on artistic form, spiritual symbolism and consciousness-related creative mechanisms in Hongshan culture.
-  </p>
- </div>
+  <div class="en">
+    <h3>Innate Consciousness</h3>
+    <p>
+      The intrinsic life-related attribute of living beings,
+      providing a fundamental basis for consciousness expression.
+    </p>
 
- <div class="project">
-  <h3 data-en="Simplification and Exaggeration in Prehistoric Sculpture"
-  data-zh="史前雕刻中的极简与夸张">Simplification and Exaggeration in Prehistoric Sculpture</h3>
-  <p data-en="Exploring different sculptural approaches and their relationship with human consciousness and creative expression."
-  data-zh="考察史前雕刻中极简与夸张的造型方式，以及不同创造机制与意识表达之间的关系。">
-  Exploring different sculptural approaches and their relationship with human consciousness and creative expression.
-  </p>
- </div>
+    <h3>Acquired Consciousness</h3>
+    <p>
+      A developing layer shaped by experience, learning,
+      environment and cultural influences.
+    </p>
 
- <div class="project">
-  <h3 data-en="From Human Consciousness to AI Expression Mechanisms"
-  data-zh="从人类意识到人工智能表达机制">From Human Consciousness to AI Expression Mechanisms</h3>
-  <p data-en="Exploring the possible mechanisms of acquired functions and continuous expression in artificial intelligence."
-  data-zh="探索人工智能后天培养型功能与持续表达发展的可能机制。">
-  Exploring the possible mechanisms of acquired functions and continuous expression in artificial intelligence.
-  </p>
- </div>
+    <h3>Interaction and Expression</h3>
+    <p>
+      Exploring how innate and acquired dimensions interact
+      in perception, artistic creation and individual development.
+    </p>
+  </div>
+
+  <div class="zh">
+    <h3>本真意识</h3>
+    <p>生命所具有的内在意识属性，是生命意识表达的基础。</p>
+
+    <h3>后天培养意识</h3>
+    <p>在环境、经验、学习和文化影响下形成与发展的意识层面。</p>
+
+    <h3>意识协同与表达</h3>
+    <p>研究不同意识层面在人类感知、艺术创造及个体发展中的相互作用。</p>
+  </div>
 </section>
 
-<section class="section" id="contact">
- <div class="section-label" data-en="06 / ACADEMIC CONNECTION" data-zh="06 / 学术联系">06 / ACADEMIC CONNECTION</div>
- <h2 data-en="Academic Contact" data-zh="学术联系">Academic Contact</h2>
- <p class="section-intro"
- data-en="For academic exchange, research discussion and potential collaboration."
- data-zh="欢迎围绕人类意识、史前艺术及人工智能表达机制开展学术交流与研究讨论。">
- For academic exchange, research discussion and potential collaboration.
- </p>
- <div class="contact-list">
-  <a class="gold-link" href="https://orcid.org/0009-0004-4690-6163" target="_blank">ORCID ↗</a>
-  <a class="gold-link" href="https://zenodo.org/" target="_blank">ZENODO ↗</a>
-  <a class="gold-link" href="https://philpeople.org/" target="_blank">PHILPEOPLE ↗</a>
- </div>
+<section id="research">
+  <div class="eyebrow">03 / RESEARCH AREAS</div>
+  <h2>Research Areas</h2>
+
+  <div class="en">
+    <h3>01. Human Consciousness</h3>
+    <p>Life, consciousness structure and the development of human expression.</p>
+
+    <h3>02. Prehistoric Art</h3>
+    <p>Consciousness expression, symbolic forms and artistic creation in prehistoric cultures.</p>
+
+    <h3>03. Artificial Intelligence</h3>
+    <p>Acquired consciousness mechanisms, AI expression and the development of artificial intelligence.</p>
+  </div>
+
+  <div class="zh">
+    <h3>01. 人类意识研究</h3>
+    <p>生命、意识结构及人类表达机制的发展。</p>
+
+    <h3>02. 史前艺术研究</h3>
+    <p>史前文化中的意识表达、艺术造型与创造机制。</p>
+
+    <h3>03. 人工智能研究</h3>
+    <p>人工智能的后天培养意识机制及其表达发展。</p>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="eyebrow">04 / ACADEMIC PUBLICATIONS</div>
+  <h2>Selected Publications</h2>
+
+  <div class="en">
+
+    <div class="paper">
+      <h3>01. Existence of Life, Attributes of Consciousness, and Prehistoric Artistic Expression: A Preliminary Proposal of the Theory of Innate Human Consciousness</h3>
+      <p>Foundational exploration of life, consciousness and prehistoric artistic expression.</p>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.23852690" target="_blank">DOI: 10.5281/zenodo.23852690 ↗</a>
+    </div>
+
+    <div class="paper">
+      <h3>02. Innate Consciousness and Acquired Consciousness: A Theoretical Exploration of the Structure and Development of Human Consciousness</h3>
+      <p>Exploration of the structure and developmental relationship between two dimensions of human consciousness.</p>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.23997702" target="_blank">DOI: 10.5281/zenodo.23997702 ↗</a>
+    </div>
+
+    <div class="paper">
+      <h3>03. Art as an Expression of Consciousness: The Intrinsic Foundations and Acquired Formation Mechanisms of Human Artistic Creation</h3>
+      <p>Research on the intrinsic foundations and acquired mechanisms of artistic creation.</p>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.24242969" target="_blank">DOI: 10.5281/zenodo.24242969 ↗</a>
+    </div>
+
+    <div class="paper">
+      <h3>04. Consciousness Expression and Relationship Organisation in Prehistoric Art: A Comparative Study from European Cave Art to Early Sculptures</h3>
+      <p>Comparative research on prehistoric artistic expression and the organisation of relationships.</p>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.24341570" target="_blank">DOI: 10.5281/zenodo.24341570 ↗</a>
+    </div>
+
+    <div class="paper">
+      <h3>05. The Interaction of Innate Consciousness and Acquired Consciousness: A Study of Individual Behaviour Formation and Expression</h3>
+      <p>Research on the interaction of consciousness dimensions in individual behaviour and expression.</p>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.24520480" target="_blank">DOI: 10.5281/zenodo.24520480 ↗</a>
+    </div>
+
+    <div class="paper">
+      <h3>06. From Human Innate Consciousness to Artificial Intelligence Expression Mechanisms: An Interdisciplinary Research Framework</h3>
+      <p>Extending the theoretical framework of human consciousness into the study of artificial intelligence expression mechanisms.</p>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.24665726" target="_blank">DOI: 10.5281/zenodo.24665726 ↗</a>
+    </div>
+
+  </div>
+
+  <div class="zh">
+    <div class="paper">
+      <h3>01. 生命的存在、意识属性与史前艺术表达——人类本真意识理论的初步提出</h3>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.23852690" target="_blank">DOI: 10.5281/zenodo.23852690 ↗</a>
+    </div>
+
+    <div class="paper">
+      <h3>02. 本真意识与后天培养意识：人类意识结构及其发展关系的理论探索</h3>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.23997702" target="_blank">DOI: 10.5281/zenodo.23997702 ↗</a>
+    </div>
+
+    <div class="paper">
+      <h3>03. Art as an Expression of Consciousness: The Intrinsic Foundations and Acquired Formation Mechanisms of Human Artistic Creation</h3>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.24242969" target="_blank">DOI: 10.5281/zenodo.24242969 ↗</a>
+    </div>
+
+    <div class="paper">
+      <h3>04. Consciousness Expression and Relationship Organisation in Prehistoric Art: A Comparative Study from European Cave Art to Early Sculptures</h3>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.24341570" target="_blank">DOI: 10.5281/zenodo.24341570 ↗</a>
+    </div>
+
+    <div class="paper">
+      <h3>05. The Interaction of Innate Consciousness and Acquired Consciousness: A Study of Individual Behaviour Formation and Expression</h3>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.24520480" target="_blank">DOI: 10.5281/zenodo.24520480 ↗</a>
+    </div>
+
+    <div class="paper">
+      <h3>06. 从人类本真意识到人工智能表达机制：一种跨领域研究框架</h3>
+      <a class="doi" href="https://doi.org/10.5281/zenodo.24665726" target="_blank">DOI: 10.5281/zenodo.24665726 ↗</a>
+    </div>
+  </div>
+
+  <p class="gold">All publications are linked to their DOI records on Zenodo.</p>
+</section>
+
+<section id="projects">
+  <div class="eyebrow">05 / ONGOING RESEARCH</div>
+  <h2>Research Projects</h2>
+
+  <div class="en">
+    <h3>Prehistoric Art and Consciousness</h3>
+    <p>Research on prehistoric sculpture, symbolic forms and the mechanisms of artistic expression.</p>
+
+    <h3>Red Mountain Culture</h3>
+    <p>Research on the artistic forms, spiritual symbolism and consciousness creation of bird-shaped jade objects.</p>
+
+    <h3>AI Expression Mechanisms</h3>
+    <p>Research on the development of AI expression mechanisms through the framework of innate and acquired consciousness.</p>
+  </div>
+
+  <div class="zh">
+    <h3>史前艺术与意识表达</h3>
+    <p>研究史前雕刻艺术、符号造型及艺术表达机制。</p>
+
+    <h3>红山文化研究</h3>
+    <p>研究鸟型玉器的造型艺术、精神象征与意识创造。</p>
+
+    <h3>人工智能表达机制</h3>
+    <p>从本真意识与后天培养意识理论框架出发，探索人工智能表达机制。</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="eyebrow">06 / ACADEMIC IDENTITY</div>
+  <h2>Academic Profile</h2>
+
+  <p>
+    <span class="gold">Researcher:</span> Bourne Wang
+  </p>
+  <p>
+    <span class="gold">Position:</span> Independent Researcher
+  </p>
+  <p>
+    <span class="gold">ORCID:</span>
+    <a class="doi" href="https://orcid.org/0009-0004-4690-6163" target="_blank">
+      0009-0004-4690-6163
+    </a>
+  </p>
+  <p>
+    <span class="gold">Research Archive:</span>
+    <a class="doi" href="https://zenodo.org/" target="_blank">Zenodo ↗</a>
+  </p>
 </section>
 
 <footer>
- BOURNE WANG · INDEPENDENT RESEARCHER · 2026
+  © 2026 Bourne Wang · Independent Researcher
+  <br>
+  Art, Human Consciousness and Artificial Intelligence
 </footer>
 
 </main>
 
 <script>
-let currentLanguage = "en";
-function toggleLanguage(){
- currentLanguage = currentLanguage === "en" ? "zh" : "en";
- document.documentElement.lang = currentLanguage;
- document.querySelectorAll("[data-en][data-zh]").forEach(el=>{
-   el.textContent = el.getAttribute("data-" + currentLanguage);
- });
- document.getElementById("langButton").textContent =
-   currentLanguage === "en" ? "中文 / EN" : "EN / 中文";
+function toggleLanguage() {
+  document.body.classList.toggle("chinese");
 }
 </script>
+
 </body>
 </html>
-
