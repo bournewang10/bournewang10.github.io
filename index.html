@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bourne Wang - Independent Researcher. Research on human consciousness, prehistoric art and artificial intelligence.">
+<title>Bourne Wang | Independent Researcher</title>
+<style>
+:root {
+  --bg: #101010;
+  --panel: #171717;
+  --text: #e8e5df;
+  --muted: #99958d;
+  --gold: #bca477;
+  --line: #30302d;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.8;
+}
+a { color: inherit; text-decoration: none; }
+.layout { min-height: 100vh; }
+.sidebar {
+  position: fixed;
+  width: 265px;
+  height: 100vh;
+  padding: 65px 35px;
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  background: #111;
+}
+.logo {
+  font-size: 25px;
+  letter-spacing: 1px;
+  color: #eee9df;
+  margin-bottom: 8px;
+}
+.role {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: var(--gold);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+nav { margin-top: 75px; }
+nav a {
+  display: block;
+  padding: 12px 0;
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  transition: color .2s;
+}
+nav a:hover { color: var(--gold); }
+.sidebar-bottom {
+  margin-top: auto;
+  color: #777;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+}
+main {
+  margin-left: 265px;
+  max-width: 1250px;
+  padding: 0 8%;
+}
+.hero {
+  min-height: 690px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: 1px solid var(--line);
+}
+.eyebrow {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(48px, 7vw, 88px);
+  font-weight: normal;
+  line-height: 1.08;
+  margin: 30px 0 18px;
+  letter-spacing: -2px;
+}
+.subtitle {
+  color: var(--muted);
+  font-size: 20px;
+  font-style: italic;
+}
+.hero-description {
+  max-width: 650px;
+  color: #b5b0a8;
+  margin-top: 38px;
+  font-size: 16px;
+}
+.section {
+  padding: 105px 0;
+  border-bottom: 1px solid var(--line);
+}
+.section-label {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+h2 {
+  font-size: 37px;
+  font-weight: normal;
+  margin: 15px 0 35px;
+}
+p { color: #b5b0a8; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 35px;
+}
+.item {
+  padding: 27px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.item small {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  letter-spacing: 1.5px;
+}
+.item h3 { font-size: 21px; font-weight: normal; }
+.item p { font-size: 14px; }
+.publication {
+  padding: 25px 0;
+  border-bottom: 1px solid var(--line);
+}
+.publication h3 { font-size: 19px; font-weight: normal; }
+.publication p { font-size: 13px; }
+.publication a, .contact-link {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+}
+footer {
+  padding: 35px 0;
+  color: #777;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+}
+@media(max-width:760px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 25px;
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+  }
+  nav {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+  }
+  .sidebar-bottom { display: none; }
+  main { margin-left: 0; padding: 0 25px; }
+  .hero { min-height: 570px; }
+  .section { padding: 70px 0; }
+  .grid { grid-template-columns: 1fr; }
+  h2 { font-size: 30px; }
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="logo">Bourne Wang</div>
+  <div class="role">Independent Researcher</div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#research">RESEARCH</a>
+    <a href="#publications">PUBLICATIONS</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+  <div class="sidebar-bottom">
+    Independent Research<br>
+    © 2026 Bourne Wang
+  </div>
+</aside>
+
+<main>
+<section class="hero" id="home">
+  <div class="eyebrow">Independent Researcher · Academic Research</div>
+  <h1>Bourne<br>Wang.</h1>
+  <div class="subtitle">Exploring Consciousness, Art and Intelligence.</div>
+  <p class="hero-description">
+    An independent research journey exploring the nature of human consciousness,
+    the origins of artistic expression, prehistoric visual culture,
+    and the evolving mechanisms of artificial intelligence.
+  </p>
+</section>
+
+<section class="section" id="about">
+  <div class="section-label">01 / ABOUT</div>
+  <h2>About the Researcher</h2>
+  <p>
+    Bourne Wang is an independent researcher whose work focuses on
+    human consciousness, prehistoric art and the relationship between
+    life, cognition and creative expression.
+  </p>
+  <p>
+    His research seeks to develop an interdisciplinary framework
+    connecting the study of early human artistic expression with
+    contemporary questions concerning artificial intelligence.
+  </p>
+</section>
+
+<section class="section" id="research">
+  <div class="section-label">02 / RESEARCH</div>
+  <h2>Research Areas</h2>
+  <div class="grid">
+    <div class="item">
+      <small>RESEARCH 01</small>
+      <h3>Human Consciousness</h3>
+      <p>Exploring the nature of life-based consciousness and the relationship between innate and acquired consciousness.</p>
+    </div>
+    <div class="item">
+      <small>RESEARCH 02</small>
+      <h3>Prehistoric Art</h3>
+      <p>Investigating prehistoric sculpture, artistic expression and the development of human consciousness.</p>
+    </div>
+    <div class="item">
+      <small>RESEARCH 03</small>
+      <h3>Artificial Intelligence</h3>
+      <p>Exploring AI expression mechanisms, acquired cognitive functions and the development of artificial intelligence.</p>
+    </div>
+    <div class="item">
+      <small>RESEARCH 04</small>
+      <h3>Ancient Art & Culture</h3>
+      <p>Researching ancient visual culture, symbolic forms and the relationship between artistic creation and human experience.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="publications">
+  <div class="section-label">03 / PUBLICATIONS</div>
+  <h2>Selected Publications</h2>
+  <p>Academic papers and ongoing research.</p>
+  <div class="publication">
+    <small>RESEARCH SERIES · 01</small>
+    <h3>Life, Consciousness and Prehistoric Artistic Expression</h3>
+    <p>Research on the nature of life and the initial theoretical framework of innate human consciousness.</p>
+    <a href="https://doi.org/10.5281/zenodo.23852690" target="_blank">VIEW PUBLICATION ↗</a>
+  </div>
+  <div class="publication">
+    <small>RESEARCH SERIES · 02</small>
+    <h3>Innate Consciousness and Acquired Consciousness</h3>
+    <p>An exploration of the structure and developmental relationship of human consciousness.</p>
+    <a href="https://doi.org/10.5281/zenodo.23997702" target="_blank">VIEW PUBLICATION ↗</a>
+  </div>
+  <div class="publication">
+    <small>RESEARCH SERIES · 03</small>
+    <h3>Further Studies on Human Consciousness and Artistic Expression</h3>
+    <p>Research within the broader framework of prehistoric art and consciousness.</p>
+    <a href="https://doi.org/10.5281/zenodo.24242969" target="_blank">VIEW PUBLICATION ↗</a>
+  </div>
+  <div class="publication">
+    <small>RESEARCH SERIES · 04</small>
+    <h3>Prehistoric Sculpture and the Expression of Consciousness</h3>
+    <p>Research into prehistoric sculptural forms and the organization of human expression.</p>
+    <a href="https://doi.org/10.5281/zenodo.24341570" target="_blank">VIEW PUBLICATION ↗</a>
+  </div>
+  <div class="publication">
+    <small>RESEARCH SERIES · 05</small>
+    <h3>Applications of the Innate and Acquired Consciousness Framework</h3>
+    <p>Exploring the relationship, resonance and balance of consciousness in artistic expression.</p>
+    <a href="https://doi.org/10.5281/zenodo.24520480" target="_blank">VIEW PUBLICATION ↗</a>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="section-label">04 / PROJECTS</div>
+  <h2>Current Research Projects</h2>
+  <div class="publication">
+    <h3>Hongshan Culture and Bird-Shaped Jade Objects</h3>
+    <p>Research on artistic form, spiritual symbolism and creative mechanisms.</p>
+  </div>
+  <div class="publication">
+    <h3>Prehistoric Sculpture and Consciousness</h3>
+    <p>Investigating simplified and exaggerated forms in prehistoric art.</p>
+  </div>
+  <div class="publication">
+    <h3>Artificial Intelligence Expression Mechanisms</h3>
+    <p>Developing a framework for understanding artificial intelligence expression and development.</p>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="section-label">05 / CONTACT</div>
+  <h2>Academic Contact</h2>
+  <p>
+    For academic exchange, research collaboration and scholarly discussion.
+  </p>
+  <a class="contact-link" href="https://orcid.org/0009-0004-4690-6163" target="_blank">
+    ORCID · 0009-0004-4690-6163 ↗
+  </a>
+</section>
+
+<footer>
+  BOURNE WANG · INDEPENDENT RESEARCHER · 2026
+</footer>
+</main>
+</div>
+</body>
+</html>
